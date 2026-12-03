@@ -1,0 +1,215 @@
+[
+  {
+    "id": 1,
+    "name": "Gwern",
+    "url": "https://gwern.net/",
+    "category": "Unconventional Ideas",
+    "description": "Long-form investigations into science, psychology and technology.",
+    "distinctive": "Extensive research and interconnected notes.",
+    "tags": [
+      "research",
+      "science"
+    ],
+    "articles": []
+  },
+  {
+    "id": 2,
+    "name": "Ludokultur",
+    "url": "https://ludokultur.de/english/",
+    "category": "Games",
+    "description": "Critical essays on game design and interactive systems.",
+    "distinctive": "Mechanics and systems as objects of criticism.",
+    "tags": [
+      "design",
+      "systems"
+    ],
+    "articles": []
+  },
+  {
+    "id": 3,
+    "name": "The Gemsbok",
+    "url": "https://thegemsbok.com/",
+    "category": "Philosophy",
+    "description": "Essays on philosophy, literature and games.",
+    "distinctive": "Connects artistic criticism and philosophical ideas.",
+    "tags": [
+      "criticism",
+      "literature"
+    ],
+    "articles": []
+  },
+  {
+    "id": 4,
+    "name": "Wave Motion Cannon",
+    "url": "https://wavemotioncannon.com/",
+    "category": "Anime",
+    "description": "Independent criticism of animation.",
+    "distinctive": "Treats animation as an artistic medium.",
+    "tags": [
+      "aesthetics",
+      "animation"
+    ],
+    "articles": [
+      {
+        "title": "It's Been Years, Where Is the Ethos Now?",
+        "url": "https://wavemotioncannon.com/2019/10/01/its-been-years-where-is-the-ethos-now/"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Meaningness",
+    "url": "https://meaningness.com/",
+    "category": "Philosophy",
+    "description": "Explores meaning beyond nihilism and eternalism.",
+    "distinctive": "Interconnected philosophical framework.",
+    "tags": [
+      "meaning",
+      "philosophy"
+    ],
+    "articles": []
+  },
+  {
+    "id": 6,
+    "name": "Second Playthrough",
+    "url": "https://second-playthrough.com/",
+    "category": "Games",
+    "description": "Independent writing on video games.",
+    "distinctive": "Critical perspectives beyond conventional reviews.",
+    "tags": [
+      "criticism",
+      "essays"
+    ],
+    "articles": []
+  },
+  {
+    "id": 7,
+    "name": "Paperpilot",
+    "url": "https://paperpilot.dev/garden/education",
+    "category": "Digital Gardens",
+    "description": "Personal collection of knowledge and ideas.",
+    "distinctive": "Nonlinear exploration.",
+    "tags": [
+      "learning",
+      "notes"
+    ],
+    "articles": []
+  },
+  {
+    "id": 8,
+    "name": "Animétudes",
+    "url": "https://animetudes.com/",
+    "category": "Anime",
+    "description": "Animation history and production.",
+    "distinctive": "Historical and artistic analysis.",
+    "tags": [
+      "history",
+      "production"
+    ],
+    "articles": []
+  },
+  {
+    "id": 9,
+    "name": "Fortress of Doors",
+    "url": "https://www.fortressofdoors.com/",
+    "category": "Games",
+    "description": "Game development and economics.",
+    "distinctive": "Connects design and economic systems.",
+    "tags": [
+      "development",
+      "economics"
+    ],
+    "articles": []
+  },
+  {
+    "id": 10,
+    "name": "Sirlin.Net",
+    "url": "https://www.sirlin.net/",
+    "category": "Games",
+    "description": "Essays on competitive game design.",
+    "distinctive": "Focus on balance and decision-making.",
+    "tags": [
+      "design",
+      "balance"
+    ],
+    "articles": []
+  },
+  {
+    "id": 11,
+    "name": "The Game Critique",
+    "url": "https://www.thegamecritique.com/",
+    "category": "Games",
+    "description": "Critical writing on games.",
+    "distinctive": "Interpretive essays.",
+    "tags": [
+      "criticism",
+      "essays"
+    ],
+    "articles": []
+  },
+  {
+    "id": 12,
+    "name": "Zero Contradictions",
+    "url": "https://zerocontradictions.net/",
+    "category": "Philosophy",
+    "description": "Independent philosophical arguments.",
+    "distinctive": "An ambitious systematic worldview.",
+    "tags": [
+      "ethics",
+      "reason"
+    ],
+    "articles": []
+  },
+  {
+    "id": 13,
+    "name": "Eclectic Passions",
+    "url": "https://eclecticpassions.net/links",
+    "category": "Digital Gardens",
+    "description": "A collection of links and interests.",
+    "distinctive": "A starting point for further exploration.",
+    "tags": [
+      "links",
+      "discovery"
+    ],
+    "articles": []
+  },
+  {
+    "id": 14,
+    "name": "okjuan",
+    "url": "https://okjuan.me/vbook/bookmarks",
+    "category": "Digital Gardens",
+    "description": "Personal notes and bookmarks.",
+    "distinctive": "Interconnected personal archive.",
+    "tags": [
+      "notes",
+      "links"
+    ],
+    "articles": []
+  },
+  {
+    "id": 15,
+    "name": "Beyond Patterns",
+    "url": "https://www.beyondpatternsjulli.com/",
+    "category": "Unconventional Ideas",
+    "description": "Personal essays and perspectives.",
+    "distinctive": "Independent long-form writing.",
+    "tags": [
+      "essays",
+      "ideas"
+    ],
+    "articles": []
+  },
+  {
+    "id": 16,
+    "name": "Ink & Switch",
+    "url": "https://www.inkandswitch.com/",
+    "category": "Unconventional Ideas",
+    "description": "Research into tools for thought.",
+    "distinctive": "Experimental computing and interfaces.",
+    "tags": [
+      "computing",
+      "research"
+    ],
+    "articles": []
+  }
+]
