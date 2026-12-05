@@ -50,3 +50,5 @@
 #articles summary{cursor:pointer;color:var(--red)}
 #articles:empty::after{content:'No articles in this view. Select a different source or filter, or refresh your subscriptions.';display:block;padding:28px;border:1px dashed var(--line);color:var(--muted);font-style:italic}
 @media(max-width:800px){#dispatch .reader{grid-template-columns:minmax(0,1fr);gap:20px}#dispatch .reader aside{position:static}#dispatch .dispatch-edition{display:none}#articles .entry{padding:16px}#dispatch .filters input{flex-basis:100%}}
+#archive .archive-entry{display:block;border:1px solid var(--line,#b7ae9b);padding:1.2rem;margin:0 0 1rem;border-left:3px solid var(--line,#b7ae9b)}
+#archive .archive-entry h3{margin:.5rem 0;overflow-wrap:anywhere}#archive .archive-entry .actions{display:flex;flex-wrap:wrap;gap:.5rem}#archive .filters{flex-wrap:wrap}#archive .filters>*{min-width:0;max-width:100%}
