@@ -1,1 +1,20 @@
 [hidden]{display:none!important}.reader{display:grid;grid-template-columns:220px 1fr;gap:24px}.reader aside{border-right:1px solid var(--line);padding-right:16px}.reader label{display:block;margin-bottom:12px}.reader select{width:100%}.entry{border-bottom:1px solid var(--line);padding:16px 0}.entry h3{margin:4px 0;font-size:24px}.entry p{margin:5px 0}.entry small{color:var(--muted)}.entry .actions{margin-top:8px}.read h3{opacity:.65}#status{position:sticky;top:0;background:var(--paper);padding:8px;border-bottom:1px solid var(--line);z-index:2;font:13px monospace}input,select{max-width:100%}#add{display:flex;flex-wrap:wrap;gap:8px}#url{flex:1;min-width:220px}button:disabled{opacity:.5;cursor:wait}@media(max-width:700px){.reader{grid-template-columns:1fr}.reader aside{border-right:0}header,main,footer{padding-inline:16px}}
+
+/* RSS entries have flat children, unlike numbered Index entries. */
+#sites .entry, #articles .entry, #subscriptions .entry {
+  display: block;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding: 18px 0;
+}
+#sites .entry > h3, #subscriptions .entry > h3 { margin: 0 0 6px; }
+#sites .entry > a, #subscriptions .entry > a {
+  display: block; font: 12px/1.6 ui-monospace, monospace;
+}
+#sites .entry > p, #subscriptions .entry > p { margin: 8px 0; font-size: 15px; color: var(--muted); }
+#sites .entry button, #subscriptions .entry button { width: auto; min-height: 0; padding: 8px 12px; }
+#sites .entry > p > button { margin: 4px 0 4px 8px; }
+#subscriptions .entry > input { margin: 4px 8px 4px 0; }
+.reader { grid-template-columns: minmax(0,220px) minmax(0,1fr); }
+.reader > * { min-width: 0; }
+@media(max-width:700px){ .reader { grid-template-columns: minmax(0,1fr); } }
