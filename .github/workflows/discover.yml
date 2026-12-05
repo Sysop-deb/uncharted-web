@@ -1,0 +1,39 @@
+name: Discover essays
+run-name: Discover ${{ inputs.request_id }}
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Public website URL
+        required: true
+        type: string
+      scope:
+        required: true
+        type: choice
+        options: [page, sitemap, crawl]
+      cap:
+        required: true
+        default: '20'
+        type: string
+      request_id:
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Discover candidate essays
+        env:
+          TARGET: ${{ inputs.target }}
+          SCOPE: ${{ inputs.scope }}
+          CAP: ${{ inputs.cap }}
+        run: python3 tools/discover.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: discovery-${{ inputs.request_id }}
+          path: discovery-result.json
+          retention-days: 1
